@@ -1,0 +1,9 @@
+{
+  "name": "basic-node-html-js-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor basico con Node, HTML y JavaScript",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
